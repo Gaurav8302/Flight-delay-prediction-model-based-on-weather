@@ -1,0 +1,40 @@
+# Model files (too large for GitHub)
+*.pkl
+
+# Large data files
+*.csv
+!balanced_training_data.csv
+*.zip
+
+# Data directories
+5m data/
+training_data_cleaned.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
